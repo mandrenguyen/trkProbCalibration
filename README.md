@@ -243,5 +243,4 @@ The most important sanity check is that `|trkIpProb3d|` for negative-IP tracks i
 
 - The calibration categories are currently hard-coded in the macros and follow the historical JetProbability category definitions used for the Run 2 pp/PbPb exercises.
 - The current helper scripts assume `ak4PFJetAnalyzer/t` and `hiEvtAnalyzer/HiTree` tree names.
-- Transfer scripts are intentionally not part of the physics algorithm and should be treated as site-local utilities.
-- If running `gfal-ls` from a CMSSW-polluted shell, use a clean environment for that command, e.g. unset `PYTHONHOME`, `PYTHONPATH`, and `LD_LIBRARY_PATH`.
+

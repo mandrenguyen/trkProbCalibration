@@ -1,0 +1,52 @@
+# Compiled objects
+*.o
+*.so
+*.d
+*.pcm
+
+# ROOT ACLiC
+*_C.so
+*_C.d
+*_C_ACLiC_dict_rdict.pcm
+
+# Executables
+*.exe
+*.out
+
+# ROOT output
+*.root
+
+# Figures
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+nohup.out
+
+# Backups
+*~
+#*#
+.\#*
+
+# Emacs
+.emacs.desktop
+.emacs.desktop.lock
+
+# macOS
+.DS_Store
+
+# Condor
+condor.log
+condor.err
+condor.out
+
+# Temporary files
+tmp/
+temp/
+
+# CMSSW build products
+tmp/
+cache/
